@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfolio-Debjit Pal</title>
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">DEBJIT'S PORTFOLIO</a>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="edu.html">Education</a>
+            <a href="exp.html">Experience</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <section class="home">
+        <div class="home-img">
+            <img src="picofme.png" alt="Profile Pic">
+        </div>
+        <div class="home-content">
+            <h1>Hi, It's <span>Debjit Pal</span></h1>
+            <h3 class="typing-text">I'm a <span id="typed"></span></h3>
+            <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+            <script>
+                var typed = new Typed('#typed', {
+                    strings: ['Student', 'Learner', 'Newbie', 'Programmer', 'Tech Enthusiast'],
+                    loop: true,
+                    typeSpeed: 100,
+                });
+            </script>
+            <p>I am still a newbie and trying to learn New things Everyday.<br>Still a Lot to learn in Programming But
+                will try my best </p>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/debjit-pal-2a12a8382?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/Debjit2008"><i class="fa-brands fa-github"></i></a>
+                <a href="https://x.com/Debjitpal021?t=qBjAhrFYPdH5c4vGIB4FGQ&s=08"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="https://www.instagram.com/debjit_pal21?utm_source=qr&igsh=bjEwOWlrZW1pYms1"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <a href="hire.png" class="btn">Hire me</a>
+        </div>
+    </section>
+</body>
+
+</html>
